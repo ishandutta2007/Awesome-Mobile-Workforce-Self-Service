@@ -48,9 +48,9 @@ The **Mobile Workforce Self-Service (ESS) market** is estimated at **$12–15B g
 
 ## 💻 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
-| ⭐ Stars | Project | Description | License | Tech Stack | Link |
+| ⭐ GitHub_Stars | Project | Description | License | Tech Stack | Link |
 |---------|---------|-------------|---------|------------|------|
 | [![frappe/hrms stars](https://img.shields.io/github/stars/frappe/hrms?style=social)](https://github.com/frappe/hrms/stargazers) | **[Frappe HR (Mobile PWA & Backend)](https://github.com/frappe/hrms)** | Full HR/payroll suite with installable mobile PWA: geolocation check-ins, leave requests, expense claims, advances, offline salary slips. 13+ modules. | MIT | Python (Frappe), Vue.js, MariaDB/Postgres | [github.com/frappe/hrms](https://github.com/frappe/hrms) |
 | [![Kimai/Kimai stars](https://img.shields.io/github/stars/Kimai/Kimai?style=social)](https://github.com/Kimai/Kimai/stargazers) | **[Kimai](https://github.com/Kimai/Kimai)** | Popular open-source time-tracking & workforce timesheet app with mobile-responsive PWA, REST API, plugins for invoicing, rates, budgets. | MIT | PHP (Symfony), React, MySQL/Postgres | [github.com/Kimai/Kimai](https://github.com/Kimai/Kimai) |
