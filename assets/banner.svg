@@ -46,7 +46,7 @@
     <mask id="titleMask">
       <rect width="1200" height="300" fill="white"/>
       <text x="600" y="135" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" fill="black">Awesome Mobile Workforce Self-Service</text>
-      <text x="600" y="200" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="400" fill="black">Curated SaaS & Open-Source Solutions for Deskless &amp; Distributed Teams</text>
+      <text x="600" y="200" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="400" fill="black">Curated SaaS &amp; Open-Source Solutions for Deskless &amp; Distributed Teams</text>
     </mask>
   </defs>
   
